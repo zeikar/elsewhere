@@ -189,4 +189,4 @@ Each automated check is written as `file` — `test title`, using the title as i
 
 - `scripts/check-base.mjs` (`npm run check:base`, in CI and in the deploy workflow before upload)
 - `e2e/engine.spec.ts` — `loads at /elsewhere/ without errors, fills the viewport and travels on its own`
-- Manual: after a deploy, open <https://zeikar.dev/elsewhere/> with DevTools' Network panel open. Every request should succeed, with no 404s, and travel should start.
+- Manual: after a deploy, open <https://zeikar.dev/elsewhere/> with DevTools' Network panel open. Every request should succeed, with no 404s (an ad blocker may block the Google Analytics one), and travel should start.
